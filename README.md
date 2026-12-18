@@ -8,7 +8,7 @@
 ---
 
 ### 🎯 About Me
-I am a **Robotics and Artificial Intelligence Engineering** undergraduate at **Universitas Airlangga** and a **McKinsey Forward** graduate focused on turning AI research into reliable, decision-ready systems. My work sits at the intersection of **LLM Interpretability**, **GraphRAG & Retrieval Systems**, and **Explainable Machine Learning**—bridging deep technical engineering with **Business Intelligence, Quantitative Analytics, and Strategic Problem-Solving**.
+I am a **Robotics and Artificial Intelligence Engineering** undergraduate at **Universitas Airlangga** focused on turning AI research into reliable, decision-ready systems. My work sits at the intersection of **LLM Interpretability**, **GraphRAG & Retrieval Systems**, and **Explainable Machine Learning**—bridging deep technical engineering with **Business Intelligence, Quantitative Analytics, and Strategic Problem-Solving**.
 
 **🔬 Current Research & Focus**
 - **Mechanistic Interpretability & Activation Steering** — Investigating Gram-Schmidt orthogonalized concept vectors in open-weight LLMs (`Qwen2.5`, `Llama 3.1`) to steer persona and tone without degrading RAG faithfulness.
