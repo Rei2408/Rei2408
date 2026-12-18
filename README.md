@@ -19,7 +19,7 @@ I am a **Robotics and Artificial Intelligence Engineering** undergraduate at **U
 ---
 
 ### 🏆 Recognition & Programs
-- 🥇 **Gold Medal & Best Invention and Innovation Award (NRCT)** — IPITEX 2026 (*WhisPr*)
+- 🥇 **Gold Medal & Best Invention and Innovation Award (NRCT)** — WYIE 2026 (*WhisPr*)
 - 🎓 **McKinsey Forward Program** — Cohort Graduate (October 2026)
 - 🥇 **Gold Medal in Entrepreneurship** — NASPO
 - 🌏 **Academic Exchange Program** — Universiti Malaya (May 2026)
