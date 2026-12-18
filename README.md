@@ -1,5 +1,5 @@
 # Reizo Nararya Alinandito
-## AI Systems, Mechanistic Interpretability & Decision Analytics | Robotics & AI Engineering @ Universitas Airlangga
+## AI Systems, Mechanistic Interpretability & Decision Analytics | Robotics & AI Engineering
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00D4FF&center=true&vCenter=true&width=820&height=90&lines=Mechanistic+Interpretability+%26+LLM+Steering;GraphRAG+%26+Grounded+AI+Systems;Explainable+AI+%26+Decision+Analytics;Applied+ML+%26+Production+Pipelines" alt="Typing SVG" />
