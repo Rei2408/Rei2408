@@ -20,10 +20,9 @@ I am a **Robotics and Artificial Intelligence Engineering** undergraduate at **U
 
 ### 🏆 Recognition & Programs
 - 🥇 **Gold Medal & Best Invention and Innovation Award (NRCT)** — WYIE 2026 (*WhisPr*)
-- 🎓 **McKinsey Forward Program** — Cohort Graduate (October 2026)
-- 🥇 **Gold Medal in Entrepreneurship** — NASPO
-- 🌏 **Academic Exchange Program** — Universiti Malaya (May 2026)
-- 📊 **11th / 260 Teams** — ARA 7.0 Data Science Competition (Kaggle Private Leaderboard)
+- 🎓 **McKinsey Forward Program** — Cohort
+- 🥇 **Gold Medal in Entrepreneurship** — NASPO 2023
+- 🌏 **Academic Mobility Program** — Universiti Malaya (May 2025)
 
 ---
 
